@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript University - User Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">TS University</h1>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#users">Users</a></li>
+                    <li><a href="#posts">Posts</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="hero" id="home">
+            <div class="container">
+                <h2 class="hero-title animate-fade-in">Welcome to TS University</h2>
+                <p class="hero-subtitle">Explore our interactive user gallery and posts</p>
+                <button class="btn btn-primary" id="openModalBtn">View Demo Modal</button>
+            </div>
+        </section>
+
+        <section class="users-section" id="users">
+            <div class="container">
+                <h2 class="section-title">Our Users</h2>
+                <div class="loading" id="usersLoading">Loading users...</div>
+                <div class="users-grid" id="usersGrid"></div>
+            </div>
+        </section>
+
+        <section class="posts-section" id="posts">
+            <div class="container">
+                <h2 class="section-title">Latest Posts</h2>
+                <div class="filter-controls">
+                    <input type="text" id="searchInput" placeholder="Search posts..." class="search-input">
+                    <button class="btn btn-secondary" id="loadPostsBtn">Load Posts</button>
+                </div>
+                <div class="loading" id="postsLoading" style="display: none;">Loading posts...</div>
+                <div class="posts-grid" id="postsGrid"></div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title">About This Project</h2>
+                <div class="about-content">
+                    <p>This project demonstrates TypeScript integration with modern web development practices.</p>
+                    <p>Features include:</p>
+                    <ul>
+                        <li>TypeScript with strict type checking</li>
+                        <li>Fetch API integration with JSONPlaceholder</li>
+                        <li>Interactive modals and animations</li>
+                        <li>Responsive design</li>
+                        <li>Scroll and click event listeners</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; created by Denys Harkavenko</p>
+            <button class="scroll-to-top" id="scrollToTop">↑</button>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <h3 class="modal-title">User Details</h3>
+            <div class="modal-body" id="modalBody">
+                <p>Click on a user card to view details!</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="dist/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+export const modal = document.getElementById('modal');
+export const modalBody = document.getElementById('modalBody');
+export const modalClose = document.getElementById('modalClose');
+export const openModalBtn = document.getElementById('openModalBtn');
+export const scrollToTopBtn = document.getElementById('scrollToTop');
+export const usersGrid = document.getElementById('usersGrid');
+export const usersLoading = document.getElementById('usersLoading');
+export const postsGrid = document.getElementById('postsGrid');
+export const postsLoading = document.getElementById('postsLoading');
+export const loadPostsBtn = document.getElementById('loadPostsBtn');
+export const searchInput = document.getElementById('searchInput');
+export const navbar = document.querySelector('.header');
+export const menuToggle = document.querySelector('.menu-toggle');
+export const navMenu = document.querySelector('.nav-menu');
+//# sourceMappingURL=dom.js.map
